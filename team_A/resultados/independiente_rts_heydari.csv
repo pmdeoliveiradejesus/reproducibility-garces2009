@@ -1,0 +1,7 @@
+Caso,Plan publicado,Inversion,Bienestar (LP independiente),Bienestar publicado,Diferencia,Objetivo,Vecinos evaluados,Mejor vecino,Ventaja del plan publicado sobre el mejor vecino,Plan publicado es optimo local
+RTS24 sin contingencias (datos sin redondear),"6-10, 10-11, 11-13, 14-23",22.99,742.59,742.59,-0.0,740.2906,92,-11-13 +7-8,1249.2178,Si
+RTS24 sin contingencias (Tabla VI redondeada),"6-10, 10-11, 11-13, 14-23",22.99,742.78,742.59,0.19,740.4785,92,-11-13 +7-8,1249.2194,Si
+RTS24 multicontingencia (datos sin redondear),"3-9, 6-10, 7-8 (2), 10-11, 11-13, 13-14",28.64,717.97,717.97,0.0,715.1072,131,+1-2,0.0566,Si
+RTS24 multicontingencia (Tablas VI y IX redondeadas),"3-9, 6-10, 7-8 (2), 10-11, 11-13, 13-14",28.64,717.95,717.97,-0.02,715.0813,131,+1-2,0.0566,Si
+"Heydari caso 1 (Garver, termicas)","2-6 (4), 3-5 (3)",180.0,462.49,462.64,-0.15,442.6585,41,+4-6,3.442,Si
+"Heydari caso 2 (Garver, termicas + eolica)","2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2)",342.0,527.3,527.62,-0.32,489.6198,66,+4-6,0.2957,Si

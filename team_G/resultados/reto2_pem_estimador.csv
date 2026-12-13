@@ -1,0 +1,5 @@
+metodo,evaluaciones,media,desv,error_media_pct
+Hora a hora (8760 h),8760,535.18,112.21,0.0
+PEM 2m (m = 5),10,540.9,133.07,1.07
+PEM 2m+1 (m = 5),11,547.02,112.84,2.21
+Valor en la media,1,594.2,0.0,11.03

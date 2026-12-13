@@ -1,0 +1,117 @@
+Solver: gurobi
+
+===== validar_garver.py =====
+
+=== Tabla IV: binivel vs. minimo costo ===
+['Binivel', '2-3, 3-5, 4-6 (3)', 25.1, '', 292.71, 1.57]
+['Costo min. esc. 1', '2-3, 3-5, 4-6 (2)', 19.31, 276.56, -2600.38, 0.11]
+['Costo min. esc. 2', '2-6 (3), 3-5 (2)', 25.1, 307.8, -556.54, 0.1]
+['Costo min. esc. 3', '2-6, 3-5, 4-6 (2)', 21.24, 303.19, -423.57, 0.09]
+['Plan art. esc. 1 (evaluado)', '2-3, 2-6 (2), 3-5', 19.31, '', -2613.03, '']
+['Plan art. esc. 2 (evaluado)', '2-3, 3-5, 4-6 (3)', 25.1, '', 292.71, '']
+
+=== Equivalencia binivel vs. un nivel ===
+binivel: 2-3, 3-5, 4-6 (3) 290204046.0 | un nivel: 2-3, 3-5, 4-6 (3) 290204046.00000006
+
+=== Modelo clasico centralizado (pico, escenario 1) ===
+3-5, 4-6 (3) 21.239 MEUR  (tesis: 3-5, 4-6 (3); 21,239)
+
+=== Tabla V: contingencias simples ===
+['1-2', '2-3, 3-5, 4-6 (3)', 25.1, 292.71, 0.49, '2-3, 3-5, 4-6 (3)', 25.1, 292.71]
+['1-4', '2-3, 3-5, 4-6 (3)', 25.1, 292.71, 0.56, '2-3, 3-5, 4-6 (3)', 25.1, 292.71]
+['1-5', '1-5, 2-3, 3-5, 4-6 (3)', 28.96, 292.72, 0.68, '1-5, 2-3, 3-5, 4-6 (3)', 28.96, 292.72]
+['2-3', '2-3, 3-5, 4-6 (3)', 25.1, 292.53, 0.51, '2-3, 3-5, 4-6 (3)', 25.1, 292.53]
+['2-4', '2-3, 3-5, 4-6 (3)', 25.1, 292.71, 0.5, '2-3, 3-5, 4-6 (3)', 25.1, 292.71]
+['3-5', '2-3, 3-5 (2), 4-6 (3)', 28.96, 292.7, 0.58, '2-3, 3-5 (2), 4-6 (3)', 28.96, 292.7]
+
+===== validar_garver_1970.py =====
+['Con redespacho', '3-5, 4-6 (3)', 110, '3-5, 4-6 (3)', 110.0, 'Si']
+['Sin redespacho', '2-6 (4), 3-5, 4-6 (2)', 200, '2-6 (4), 3-5, 4-6 (2)', 200.0, 'Si']
+
+===== validar_rts24.py --caso nc =====
+Datos: exactos
+
+=== Tabla VIII: RTS24 sin contingencias ===
+['Binivel', '6-10, 10-11, 11-13, 14-23', 22.99, '', 742.59, 740.2906, 6.0]
+['Un nivel (verificacion)', '6-10, 10-11, 11-13, 14-23', 22.99, '', 742.59, 740.2906, 1.0]
+['Costo min. esc. 1', '6-7, 7-8, 13-14', 9.02, 669.51, -2430.44, '', 0.2]
+['Costo min. esc. 2', '2-8, 6-7 (2), 7-8, 11-13', 17.48, 677.79, 687.17, '', 0.3]
+['Costo min. esc. 3', '6-10, 7-8 (2), 13-14', 9.13, 701.1, -1399.75, '', 0.4]
+
+===== validar_heydari.py =====
+[1, 'Binivel', '2-6 (4), 3-5 (3)', '2-6 (4), 3-5 (3)', 180.0, 180.0, 442.66, 442.81, 462.49]
+[1, 'Un nivel', '2-6 (4), 3-5 (3)', '2-6 (4), 3-5 (3)', 180.0, 180.0, 442.66, 442.81, 462.49]
+[1, 'E fosil [GWh]', 9624.86, 9624.86, 9627.92, 'No']
+[1, 'Consumo [GWh]', 9624.86, 9624.86, 9627.92, 'No']
+[1, 'Racionamiento [GWh]', 0.0, 0.0, 0.0, 'Si']
+[2, 'Binivel', '2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2)', '2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2)', 342.0, 342.0, 489.62, 489.94, 527.3]
+[2, 'Un nivel', '2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2)', '2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2)', 342.0, 342.0, 489.62, 489.94, 527.3]
+[2, 'E fosil [GWh]', 7018.8, 7130.4, 7120.48, 'Si']
+[2, 'E eolica [GWh]', 2210.72, 2210.72, 2213.81, 'No']
+[2, 'Consumo [GWh]', 9295.37, 9406.97, 9400.21, 'Si']
+[2, 'Racionamiento [GWh]', 65.86, 65.86, 65.92, 'No']
+
+===== comparar_metodologias.py =====
+[1, 'M1 Curva de duracion (Heydari)', 5, '2-6 (4), 3-5 (3)', 180.0, 442.66, 462.49, 11434.0, 462.49, 11434.0, 442.66, 0.0, 0.7]
+[1, 'M2 PEM 2m', 2, '2-6 (3), 3-5 (2)', 130.0, 446.12, 460.45, 11258.0, 342.18, 33223.0, 327.86, 114.8, 0.4]
+[1, 'M2 PEM 2m+1', 3, '2-6 (4), 3-5 (3)', 180.0, 442.79, 462.62, 11413.0, 462.49, 11434.0, 442.66, 0.0, 0.5]
+[2, 'M1 Curva de duracion (Heydari)', 30, '2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2)', 342.0, 489.62, 527.3, 38705.0, 527.3, 38705.0, 489.62, 0.0, 17.3]
+[2, 'M2 PEM 2m por bloque', 10, '2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2)', 342.0, 481.18, 518.85, 37403.0, 527.3, 38705.0, 489.62, 0.0, 4.2]
+[2, 'M2 PEM 2m+1 por bloque', 15, '2-6 (4), 3-5 (2), 4-6 (3), 5-6 (2)', 372.0, 496.77, 537.75, 39149.0, 530.31, 38836.0, 489.32, 0.3, 5.8]
+[2, 'M2 PEM 2m global', 4, '2-6 (4), 3-5 (2), 4-6 (3), 5-6', 311.0, 566.63, 600.89, 15492.0, 510.33, 38412.0, 476.07, 13.55, 0.9]
+[2, 'M2 PEM 2m+1 global', 5, '2-6 (4), 3-5 (2), 4-6 (4), 5-6', 341.0, 563.54, 601.11, 15484.0, 517.41, 38248.0, 479.84, 9.78, 1.3]
+
+===== verificacion_independiente\enumerar_garver.py =====
+Planes dentro del presupuesto: 2752
+Tabla IV  mejor: 2-3, 3-5, 4-6 (3) | inv 25.10 | SW 292.71 | obj 290.2040 | 2o mejor: 1-5, 2-3, 3-5, 4-6 (3) (obj 289.8192) | 7 s
+Tabla V (1, 2)  mejor: 2-3, 3-5, 4-6 (3) | inv 25.10 | SW 292.71 | 2o: 1-5, 2-3, 3-5, 4-6 (3) (dif 0.3848)
+Tabla V (1, 4)  mejor: 2-3, 3-5, 4-6 (3) | inv 25.10 | SW 292.71 | 2o: 1-5, 2-3, 3-5, 4-6 (3) (dif 0.3848)
+Tabla V (1, 5)  mejor: 1-5, 2-3, 3-5, 4-6 (3) | inv 28.96 | SW 292.72 | 2o: 2-3, 3-5 (2), 4-6 (3) (dif 0.0117)
+Tabla V (2, 3)  mejor: 2-3, 3-5, 4-6 (3) | inv 25.10 | SW 292.53 | 2o: 2-3 (2), 3-5, 4-6 (3) (dif 0.2024)
+Tabla V (2, 4)  mejor: 2-3, 3-5, 4-6 (3) | inv 25.10 | SW 292.71 | 2o: 1-5, 2-3, 3-5, 4-6 (3) (dif 0.3848)
+Tabla V (3, 5)  mejor: 2-3, 3-5 (2), 4-6 (3) | inv 28.96 | SW 292.70 | 2o: 1-5, 2-3, 3-5, 4-6 (3) (dif 0.4711)
+Minimo costo esc. 1: 4 plan(es) optimo(s), inv 19.31: ['2-6 (2), 3-5 (2)', '2-3, 3-5, 4-6 (2)', '2-3, 2-6 (2), 3-5', '1-5, 2-6 (2), 3-5'] | articulo: 2-3, 2-6 (2), 3-5
+Minimo costo esc. 2: 2 plan(es) optimo(s), inv 25.10: ['2-6 (3), 3-5 (2)', '2-3, 3-5, 4-6 (3)'] | articulo: 2-3, 3-5, 4-6 (3)
+Minimo costo esc. 3: 1 plan(es) optimo(s), inv 21.24: ['2-6, 3-5, 4-6 (2)'] | articulo: 2-6, 3-5, 4-6 (2)
+
+===== verificacion_independiente\verificar_rts_heydari.py =====
+RTS24 sin contingencias (datos sin redondear): inv 22.99 | SW 742.59 (publicado 742.59) | obj 740.2906 | 92 vecinos, mejor vecino '-11-13 +7-8' queda 1249.2178 MEUR/ano por debajo | 1 s
+RTS24 sin contingencias (Tabla VI redondeada): inv 22.99 | SW 742.78 (publicado 742.59) | obj 740.4785 | 92 vecinos, mejor vecino '-11-13 +7-8' queda 1249.2194 MEUR/ano por debajo | 1 s
+RTS24 multicontingencia (datos sin redondear): inv 28.64 | SW 717.97 (publicado 717.97) | obj 715.1072 | 131 vecinos, mejor vecino '+1-2' queda 0.0566 MEUR/ano por debajo | 6 s
+RTS24 multicontingencia (Tablas VI y IX redondeadas): inv 28.64 | SW 717.95 (publicado 717.97) | obj 715.0813 | 131 vecinos, mejor vecino '+1-2' queda 0.0566 MEUR/ano por debajo | 6 s
+Heydari caso 1 (Garver, termicas): inv 180.00 | SW 462.49 (publicado 462.64) | obj 442.6585 | 41 vecinos, mejor vecino '+4-6' queda 3.4420 M$/ano por debajo | 0 s
+Heydari caso 2 (Garver, termicas + eolica): inv 342.00 | SW 527.30 (publicado 527.62) | obj 489.6198 | 66 vecinos, mejor vecino '+4-6' queda 0.2957 M$/ano por debajo | 2 s
+
+===== sensibilidad_bigM.py =====
+['Garver', 'Articulo: M=1000, G=1000', 1000, 1000, '2-3, 3-5, 4-6 (3)', 25.1, 290.204, 2.0, 0.46]
+['Garver', 'M=2pi, G=1000', 6.289, 1000, '2-3, 3-5, 4-6 (3)', 25.1, 290.204, 2.0, 0.53]
+['Garver', 'M=2pi, G=2 max cU (propuesto)', 6.289, 24000.0, '2-3, 3-5, 4-6 (3)', 25.1, 290.204, 2.0, 0.38]
+['Garver', 'M=2pi, G=100 (recortado)', 6.289, 100, '2-3, 3-5, 4-6 (3)', 25.1, 290.204, 2.0, 0.38]
+['Garver', 'M=2pi, G=10 (recortado)', 6.289, 10, '2-3, 3-5, 4-6 (3)', 25.1, 290.204, 2.0, 0.4]
+['RTS24 sin cont.', 'Articulo: M=1000, G=1000', 1000, 1000, '6-10, 10-11, 11-13, 14-23', 22.99, 740.2906, 242.05, 10.46]
+['RTS24 sin cont.', 'M=2pi, G=1000', 6.289, 1000, '6-10, 10-11, 11-13, 14-23', 22.99, 740.2906, 242.05, 6.73]
+['RTS24 sin cont.', 'M=2pi, G=2 max cU (propuesto)', 6.289, 20000.0, '6-10, 10-11, 11-13, 14-23', 22.99, 740.2906, 242.05, 5.75]
+['RTS24 sin cont.', 'M=2pi, G=100 (recortado)', 6.289, 100, '6-10, 7-8, 10-12, 13-14, 14-16', 22.19, 724.1041, 24.71, 7.31]
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: infeasibleOrUnbounded
+    - message from solver: <undefined>
+['RTS24 sin cont.', 'M=2pi, G=10 (recortado)', 6.289, 10, 'INFACTIBLE', '', '', '', 46.45]
+
+===== validar_rts24.py --caso mc =====
+Datos: exactos
+
+=== Tabla X: RTS24 multicontingencia ===
+['Un nivel (verificacion)', '3-9, 6-10, 7-8 (2), 10-11, 11-13, 13-14', 28.64, 717.97, 715.1072, 29.2]
+['Binivel', '3-9, 6-10, 7-8 (2), 10-11, 11-13, 13-14', 28.64, 717.97, 715.1072, 1294.3]
+
+===== RESUMEN =====
+validar_garver.py                                            ok                          8 s
+validar_garver_1970.py                                       ok                          1 s
+validar_rts24.py --caso nc                                   ok                         10 s
+validar_heydari.py                                           ok                         29 s
+comparar_metodologias.py                                     ok                         41 s
+verificacion_independiente\enumerar_garver.py                ok                         27 s
+verificacion_independiente\verificar_rts_heydari.py          ok                         17 s
+sensibilidad_bigM.py                                         ok                         79 s
+validar_rts24.py --caso mc                                   ok                       1327 s

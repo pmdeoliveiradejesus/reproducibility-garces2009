@@ -1,0 +1,57 @@
+{
+  "swm_plan_paper": {
+    "paper": 717.97,
+    "bloques_exactos": {
+      "pesos_impresos": 717.7569070423098,
+      "pesos_exactos": 717.9715657398867
+    },
+    "bloques_impresos": {
+      "pesos_impresos": 717.9456439859631,
+      "pesos_exactos": 718.1603601036674
+    }
+  },
+  "oraculo_bloques-impresos_pesos-impresos": {
+    "estado": "OPTIMO",
+    "plan": "3-9, 6-10, 7-8 (2), 10-11, 11-13, 13-14",
+    "inv": 28.64341,
+    "swm": 717.9456439859613,
+    "obj": 715.0813029859613,
+    "gap": 0.0,
+    "t": 12.95009970664978,
+    "max_phi": NaN,
+    "racion_max": 0.0
+  },
+  "oraculo_bloques-exactos_pesos-impresos": {
+    "estado": "OPTIMO",
+    "plan": "3-9, 6-10, 7-8 (2), 10-11, 11-13, 13-14",
+    "inv": 28.64341,
+    "swm": 717.7569070423159,
+    "obj": 714.8925660423166,
+    "gap": 0.0,
+    "t": 14.688361406326294,
+    "max_phi": NaN,
+    "racion_max": 0.0
+  },
+  "oraculo_bloques-exactos_pesos-exactos": {
+    "estado": "OPTIMO",
+    "plan": "3-9, 6-10, 7-8 (2), 10-11, 11-13, 13-14",
+    "inv": 28.64341,
+    "swm": 717.9715657398881,
+    "obj": 715.1072247398895,
+    "gap": 0.0,
+    "t": 14.4321768283844,
+    "max_phi": NaN,
+    "racion_max": 0.0
+  },
+  "dualidad_bloques-exactos_pesos-exactos": {
+    "estado": "OPTIMO",
+    "plan": "3-9, 6-10, 7-8 (2), 10-11, 11-13, 13-14",
+    "inv": 28.64341,
+    "swm": 717.9715657399254,
+    "obj": 715.1072247399262,
+    "gap": 0.0,
+    "t": 2067.6803958415985,
+    "max_phi": 45.280015367285955,
+    "racion_max": 0.0
+  }
+}

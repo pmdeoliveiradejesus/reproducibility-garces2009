@@ -1,0 +1,8 @@
+Caso,Indicador,Minimo entre despachos optimos,Maximo entre despachos optimos,Heydari,Heydari dentro del rango
+1,E fosil [GWh],9624.86,9624.86,9627.92,No
+1,Consumo [GWh],9624.86,9624.86,9627.92,No
+1,Racionamiento [GWh],0.0,0.0,0.0,Si
+2,E fosil [GWh],7018.8,7130.4,7120.48,Si
+2,E eolica [GWh],2210.72,2210.72,2213.81,No
+2,Consumo [GWh],9295.37,9406.97,9400.21,Si
+2,Racionamiento [GWh],65.86,65.86,65.92,No

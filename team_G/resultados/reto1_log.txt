@@ -1,0 +1,20 @@
+Garver             Bilevel           2-3, 3-5, 4-6 (3)                          inv= 25.10 ( 25.10)  SW=   292.71 (   292.71)  OK
+Garver             Costo-min E1      2-3, 2-6 (2), 3-5                          inv= 19.31 ( 19.31)  SW= -2613.03 ( -2613.02)  OK
+    -> 4 planes óptimos de igual costo (1.9308 M€/año); bienestar promedio entre -3771.27 y -2600.38 M€
+Garver             Costo-min E2      2-3, 3-5, 4-6 (3)                          inv= 25.10 ( 25.10)  SW=   292.71 (   292.71)  OK
+    -> 2 planes óptimos de igual costo (2.5100 M€/año); bienestar promedio entre -556.54 y 292.71 M€
+Garver             Costo-min E3      2-6, 3-5, 4-6 (2)                          inv= 21.24 ( 21.24)  SW=  -423.57 (  -423.57)  OK
+Garver             Contingencia 1-2  2-3, 3-5, 4-6 (3)                          inv= 25.10 ( 25.10)  SW=   292.71 (   292.71)  OK
+Garver             Contingencia 1-4  2-3, 3-5, 4-6 (3)                          inv= 25.10 ( 25.10)  SW=   292.71 (   292.71)  OK
+Garver             Contingencia 1-5  1-5, 2-3, 3-5, 4-6 (3)                     inv= 28.96 ( 28.96)  SW=   292.72 (   292.72)  OK
+Garver             Contingencia 2-3  2-3, 3-5, 4-6 (3)                          inv= 25.10 ( 25.10)  SW=   292.53 (   292.53)  OK
+Garver             Contingencia 2-4  2-3, 3-5, 4-6 (3)                          inv= 25.10 ( 25.10)  SW=   292.71 (   292.71)  OK
+Garver             Contingencia 3-5  2-3, 3-5 (2), 4-6 (3)                      inv= 28.96 ( 28.96)  SW=   292.70 (   292.70)  OK
+IEEE 24            Bilevel           6-10, 10-11, 11-13, 14-23                  inv= 22.99 ( 22.99)  SW=   742.78 (   742.59)  OK
+IEEE 24            Costo-min E1      6-7, 7-8, 13-14                            inv=  9.02 (  9.02)  SW= -2430.25 ( -2430.44)  OK
+IEEE 24            Costo-min E2      2-8, 6-7 (2), 7-8, 11-13                   inv= 17.48 ( 17.48)  SW=   687.35 (   687.17)  OK
+IEEE 24            Costo-min E3      6-10, 7-8 (2), 13-14                       inv=  9.13 (  9.13)  SW= -1399.57 ( -1399.75)  OK
+    -> resuelto con el modelo de un nivel; certificado en el MILP KKT con x fijo (715.2960 = 715.2960 M€, 1.8 s)
+IEEE 24 multicont. Bilevel           3-9, 6-10, 7-8 (2), 10-11, 11-13, 13-14    inv= 28.64 ( 28.64)  SW=   718.16 (   717.97)  OK
+
+Planes iguales al paper: 15/15   máx. |dif. bienestar| = 0.027 %

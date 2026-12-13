@@ -1,0 +1,16 @@
+{'sistema': 'Garver', 'parametro': 'Gamma', 'valor': 1, 'Gamma': 1, 'M': 1000.0, 'plan': '1-5, 2-3, 3-5, 4-6 (3)', 'objetivo': 289.8192, 'estado': 'optimal', 'tiempo_s': 0.44}
+{'sistema': 'Garver', 'parametro': 'Gamma', 'valor': 5, 'Gamma': 5, 'M': 1000.0, 'plan': '2-3, 3-5, 4-6 (3)', 'objetivo': 290.204, 'estado': 'optimal', 'tiempo_s': 0.26}
+{'sistema': 'Garver', 'parametro': 'Gamma', 'valor': 10, 'Gamma': 10, 'M': 1000.0, 'plan': '2-3, 3-5, 4-6 (3)', 'objetivo': 290.204, 'estado': 'optimal', 'tiempo_s': 0.27}
+{'sistema': 'Garver', 'parametro': 'Gamma', 'valor': 100, 'Gamma': 100, 'M': 1000.0, 'plan': '2-3, 3-5, 4-6 (3)', 'objetivo': 290.204, 'estado': 'optimal', 'tiempo_s': 0.15}
+{'sistema': 'Garver', 'parametro': 'Gamma', 'valor': 1000.0, 'Gamma': 1000.0, 'M': 1000.0, 'plan': '2-3, 3-5, 4-6 (3)', 'objetivo': 290.204, 'estado': 'optimal', 'tiempo_s': 0.16}
+{'sistema': 'Garver', 'parametro': 'Gamma', 'valor': 10000.0, 'Gamma': 10000.0, 'M': 1000.0, 'plan': '2-3, 3-5, 4-6 (3)', 'objetivo': 290.204, 'estado': 'optimal', 'tiempo_s': 0.18}
+{'sistema': 'Garver', 'parametro': 'Gamma', 'valor': 100000.0, 'Gamma': 100000.0, 'M': 1000.0, 'plan': '2-3, 3-5, 4-6 (3)', 'objetivo': 290.204, 'estado': 'optimal', 'tiempo_s': 0.2}
+{'sistema': 'Garver', 'parametro': 'Gamma', 'valor': 1000000.0, 'Gamma': 1000000.0, 'M': 1000.0, 'plan': '2-3, 3-5, 4-6 (3)', 'objetivo': 290.204, 'estado': 'optimal', 'tiempo_s': 0.2}
+{'sistema': 'Garver', 'parametro': 'M', 'valor': 6.3, 'Gamma': 1000.0, 'M': 6.3, 'plan': '2-3, 3-5, 4-6 (3)', 'objetivo': 290.204, 'estado': 'optimal', 'tiempo_s': 0.29}
+{'sistema': 'Garver', 'parametro': 'M', 'valor': 10, 'Gamma': 1000.0, 'M': 10, 'plan': '2-3, 3-5, 4-6 (3)', 'objetivo': 290.204, 'estado': 'optimal', 'tiempo_s': 0.17}
+{'sistema': 'Garver', 'parametro': 'M', 'valor': 100, 'Gamma': 1000.0, 'M': 100, 'plan': '2-3, 3-5, 4-6 (3)', 'objetivo': 290.204, 'estado': 'optimal', 'tiempo_s': 0.16}
+{'sistema': 'Garver', 'parametro': 'M', 'valor': 1000, 'Gamma': 1000.0, 'M': 1000, 'plan': '2-3, 3-5, 4-6 (3)', 'objetivo': 290.204, 'estado': 'optimal', 'tiempo_s': 0.17}
+{'sistema': 'Heydari caso 2', 'parametro': 'Gamma', 'valor': 1000.0, 'Gamma': 1000.0, 'M': 1000.0, 'plan': '2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2)', 'objetivo': 490.9376, 'estado': 'optimal', 'tiempo_s': 35.1}
+{'sistema': 'Heydari caso 2', 'parametro': 'Gamma', 'valor': 2000.0, 'Gamma': 2000.0, 'M': 1000.0, 'plan': '2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2)', 'objetivo': 490.9376, 'estado': 'optimal', 'tiempo_s': 27.86}
+{'sistema': 'Heydari caso 2', 'parametro': 'Gamma', 'valor': 10000.0, 'Gamma': 10000.0, 'M': 1000.0, 'plan': '2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2)', 'objetivo': 490.9376, 'estado': 'optimal', 'tiempo_s': 27.06}
+{'sistema': 'Heydari caso 2', 'parametro': 'Gamma', 'valor': 100000.0, 'Gamma': 100000.0, 'M': 1000.0, 'plan': '2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2)', 'objetivo': 490.9376, 'estado': 'optimal', 'tiempo_s': 33.63}

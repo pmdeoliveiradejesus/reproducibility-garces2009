@@ -1,0 +1,65 @@
+caso 1: AC 2-6 (4), 3-5 (3)                       DC —     inv= 180.0 (180)  obj=  443.08 (442.81)  OK  LMP 78.10/6.10
+caso 2: AC 2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2)     DC —     inv= 342.0 (342)  obj=  490.94 (489.94)  OK  LMP 215.24/359.38
+caso 3: AC 2-6 (4), 3-5 (3), 3-6, 4-6 (2)         DC 2-6   inv= 342.6 (342.6)  obj=  493.92 (492.98)  OK  LMP 193.30/338.96
+caso 4: AC 2-6 (4), 3-5 (3), 4-6 (3)              DC 2-6   inv= 324.6 (324.6)  obj= 1656.53 (1652.41)  OK  LMP 243.29/393.51
+caso 2 (W=0,351 en t=1, ω=2): AC 2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2)     DC —     inv= 342.0 (342)  obj=  490.74 (489.94)  OK  LMP 236.19/376.04
+Heydari (Fig. 2)  N= 5  2-6 (4), 3-5 (3)               inv= 180.0  obj modelo=  443.08  obj hora a hora=  396.90  t=0.2s
+Igual duración    N=96  2-6 (4), 3-5 (3), 3-6          inv= 228.0  obj modelo=  398.42  obj hora a hora=  397.70  t=110.1s
+Óptima (Fisher)   N= 1  2-6 (2), 3-5                   inv=  80.0  obj modelo=  413.69  obj hora a hora=   68.79  t=0.0s
+Óptima (Fisher)   N= 2  2-6 (2), 3-5 (2)               inv= 100.0  obj modelo=  410.26  obj hora a hora=  230.53  t=0.1s
+Óptima (Fisher)   N= 3  2-6 (3), 3-5 (2)               inv= 130.0  obj modelo=  408.30  obj hora a hora=  362.76  t=0.1s
+Óptima (Fisher)   N= 4  1-5, 2-6 (3), 3-5 (2)          inv= 150.0  obj modelo=  405.66  obj hora a hora=  365.16  t=0.2s
+Óptima (Fisher)   N= 5  2-6 (4), 3-5 (3)               inv= 180.0  obj modelo=  403.56  obj hora a hora=  396.90  t=0.3s
+Óptima (Fisher)   N= 6  2-6 (4), 3-5 (3)               inv= 180.0  obj modelo=  403.55  obj hora a hora=  396.90  t=0.3s
+Óptima (Fisher)   N= 8  2-6 (4), 3-5 (3)               inv= 180.0  obj modelo=  402.67  obj hora a hora=  396.90  t=0.4s
+Óptima (Fisher)   N=10  2-6 (4), 3-5 (3)               inv= 180.0  obj modelo=  402.34  obj hora a hora=  396.90  t=2.4s
+Óptima (Fisher)   N=12  2-6 (4), 3-5 (3)               inv= 180.0  obj modelo=  402.08  obj hora a hora=  396.90  t=2.0s
+Óptima (Fisher)   N=16  2-6 (4), 3-5 (2), 5-6          inv= 221.0  obj modelo=  398.84  obj hora a hora=  397.58  t=8.7s
+Óptima (Fisher)   N=24  2-6 (4), 3-5 (3), 3-6          inv= 228.0  obj modelo=  397.74  obj hora a hora=  397.70  t=14.2s
+Óptima (Fisher)   N=48  2-6 (4), 3-5 (3), 3-6          inv= 228.0  obj modelo=  397.73  obj hora a hora=  397.70  t=29.3s
+Igual duración    N= 1  2-6 (2), 3-5                   inv=  80.0  obj modelo=  413.69  obj hora a hora=   68.79  t=0.0s
+Igual duración    N= 2  2-6 (3), 3-5 (2)               inv= 130.0  obj modelo=  409.46  obj hora a hora=  362.76  t=0.1s
+Igual duración    N= 3  2-6 (3), 3-5 (2)               inv= 130.0  obj modelo=  408.77  obj hora a hora=  362.76  t=0.2s
+Igual duración    N= 4  2-6 (3), 3-5 (2)               inv= 130.0  obj modelo=  408.42  obj hora a hora=  362.76  t=0.2s
+Igual duración    N= 5  2-6 (3), 3-5 (2)               inv= 130.0  obj modelo=  408.09  obj hora a hora=  362.76  t=0.2s
+Igual duración    N= 6  2-6 (3), 3-5 (2)               inv= 130.0  obj modelo=  407.70  obj hora a hora=  362.76  t=0.2s
+Igual duración    N= 8  2-6 (4), 3-5 (3)               inv= 180.0  obj modelo=  403.56  obj hora a hora=  396.90  t=0.4s
+Igual duración    N=10  2-6 (4), 3-5 (3)               inv= 180.0  obj modelo=  403.52  obj hora a hora=  396.90  t=2.1s
+Igual duración    N=12  2-6 (4), 3-5 (3)               inv= 180.0  obj modelo=  403.52  obj hora a hora=  396.90  t=3.1s
+Igual duración    N=16  2-6 (4), 3-5 (3)               inv= 180.0  obj modelo=  403.44  obj hora a hora=  396.90  t=2.1s
+Igual duración    N=24  2-6 (4), 3-5 (3)               inv= 180.0  obj modelo=  403.39  obj hora a hora=  396.90  t=1.5s
+Igual duración    N=48  2-6 (4), 3-5 (2), 5-6          inv= 221.0  obj modelo=  399.10  obj hora a hora=  397.58  t=44.3s
+Óptima con pico   N= 2  2-6 (4), 3-5 (2)               inv= 160.0  obj modelo=  400.73  obj hora a hora=  390.79  t=0.1s
+Óptima con pico   N= 3  2-6 (4), 3-5 (2)               inv= 160.0  obj modelo=  400.11  obj hora a hora=  390.79  t=0.1s
+Óptima con pico   N= 4  2-6 (4), 3-5 (2)               inv= 160.0  obj modelo=  399.15  obj hora a hora=  390.79  t=0.2s
+Óptima con pico   N= 5  2-6 (4), 3-5 (2)               inv= 160.0  obj modelo=  398.71  obj hora a hora=  390.79  t=1.5s
+Óptima con pico   N= 6  2-6 (4), 3-5 (2)               inv= 160.0  obj modelo=  398.68  obj hora a hora=  390.79  t=0.3s
+Óptima con pico   N= 8  2-6 (4), 3-5 (2)               inv= 160.0  obj modelo=  398.71  obj hora a hora=  390.79  t=0.4s
+Óptima con pico   N=10  2-6 (4), 3-5 (3), 3-6          inv= 228.0  obj modelo=  398.46  obj hora a hora=  397.70  t=4.1s
+Óptima con pico   N=12  2-6 (4), 3-5 (3), 3-6          inv= 228.0  obj modelo=  398.45  obj hora a hora=  397.70  t=5.8s
+Óptima con pico   N=16  2-6 (4), 3-5 (3), 3-6          inv= 228.0  obj modelo=  398.43  obj hora a hora=  397.70  t=8.6s
+Óptima con pico   N=24  2-6 (4), 3-5 (3), 3-6          inv= 228.0  obj modelo=  398.43  obj hora a hora=  397.70  t=10.0s
+Óptima con pico   N=48  2-6 (4), 3-5 (3), 3-6          inv= 228.0  obj modelo=  398.42  obj hora a hora=  397.70  t=33.9s
+caso 2 Valor esperado             cond=  5  AC 2-6 (4), 3-5 (2), 4-6 (3), 5-6 (2)   DC —    inv= 372.0 obj= 571.16  obj hora a hora= 496.85  t=0.9s
+caso 2 PEM 2m (m = 5)             cond= 15  AC 2-6 (4), 3-5 (2), 4-6 (3), 5-6 (2)   DC —    inv= 372.0 obj= 514.27  obj hora a hora= 496.85  t=10.1s
+caso 2 PEM 2m+1 (m = 5)           cond= 15  AC 2-6 (4), 3-5 (2), 4-6 (3), 5-6 (2)   DC —    inv= 372.0 obj= 517.48  obj hora a hora= 496.85  t=11.1s
+caso 2 PEM 2m por bloque (m = 1)  cond= 10  AC 2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2)   DC —    inv= 342.0 obj= 494.64  obj hora a hora= 497.51  t=7.4s
+caso 2 3 cuantiles                cond= 15  AC 2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2)   DC —    inv= 342.0 obj= 507.29  obj hora a hora= 497.51  t=8.0s
+caso 2 6 niveles de Heydari       cond= 30  AC 2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2)   DC —    inv= 342.0 obj= 490.94  obj hora a hora= 497.51  t=21.3s
+caso 2 6 cuantiles                cond= 30  AC 2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2)   DC —    inv= 342.0 obj= 502.43  obj hora a hora= 497.51  t=20.9s
+caso 2 10 cuantiles               cond= 50  AC 2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2)   DC —    inv= 342.0 obj= 501.06  obj hora a hora= 497.51  t=44.3s
+caso 2 20 cuantiles               cond=100  AC 2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2)   DC —    inv= 342.0 obj= 497.66  obj hora a hora= 497.51  t=187.7s
+caso 3 Valor esperado             cond=  5  AC 2-6 (4), 3-5 (3), 3-6, 4-6 (2)       DC 2-6  inv= 342.6 obj= 574.40  obj hora a hora= 500.09  t=0.7s
+caso 3 PEM 2m (m = 5)             cond= 15  AC 2-6 (4), 3-5 (3), 3-6, 4-6 (2)       DC 2-6  inv= 342.6 obj= 517.51  obj hora a hora= 500.09  t=15.6s
+caso 3 PEM 2m+1 (m = 5)           cond= 15  AC 2-6 (4), 3-5 (3), 3-6, 4-6 (2)       DC 2-6  inv= 342.6 obj= 520.71  obj hora a hora= 500.09  t=14.8s
+caso 3 PEM 2m por bloque (m = 1)  cond= 10  AC 2-6 (4), 3-5 (3), 4-6 (2)            DC 2-6  inv= 294.6 obj= 498.05  obj hora a hora= 487.72  t=7.0s
+caso 3 3 cuantiles                cond= 15  AC 2-6 (4), 3-5 (3), 3-6, 4-6 (2)       DC 2-6  inv= 342.6 obj= 509.99  obj hora a hora= 500.09  t=12.1s
+caso 3 6 niveles de Heydari       cond= 30  AC 2-6 (4), 3-5 (3), 3-6, 4-6 (2)       DC 2-6  inv= 342.6 obj= 493.92  obj hora a hora= 500.09  t=30.5s
+caso 3 6 cuantiles                cond= 30  AC 2-6 (4), 3-5 (3), 3-6, 4-6 (2)       DC 2-6  inv= 342.6 obj= 505.08  obj hora a hora= 500.09  t=44.1s
+caso 3 10 cuantiles               cond= 50  AC 2-6 (4), 3-5 (3), 3-6, 4-6 (2)       DC 2-6  inv= 342.6 obj= 503.91  obj hora a hora= 500.09  t=68.1s
+caso 3 20 cuantiles               cond=100  AC 2-6 (4), 3-5 (3), 3-6, 4-6 (2)       DC 2-6  inv= 342.6 obj= 500.36  obj hora a hora= 500.09  t=330.2s
+              metodo  evaluaciones  media   desv  error_media_pct
+Hora a hora (8760 h)          8760 535.18 112.21             0.00
+      PEM 2m (m = 5)            10 540.90 133.07             1.07
+    PEM 2m+1 (m = 5)            11 547.02 112.84             2.21
+   Valor en la media             1 594.20   0.00            11.03

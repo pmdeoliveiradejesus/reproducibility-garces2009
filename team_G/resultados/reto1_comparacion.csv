@@ -1,0 +1,16 @@
+sistema,caso,plan,plan_paper,plan_igual,inversion_M,inversion_paper,sw_prom_M,sw_prom_paper,dif_sw_pct,solver,modo,estado,gap,tiempo_s,nota,obj_kkt,obj_unico,n_optimos,sw_esc_M,sw_esc_paper
+Garver,Bilevel,"2-3, 3-5, 4-6 (3)","2-3, 3-5, 4-6 (3)",True,25.1,25.1,292.71,292.71,0.001,gurobi,kkt,optimal,0.0,0.34,,290.204,290.204,,,
+Garver,Costo-min E1,"2-3, 2-6 (2), 3-5","2-3, 2-6 (2), 3-5",True,19.31,19.31,-2613.03,-2613.02,-0.0,gurobi,costo_min,optimal,0.0,0.16,4 planes óptimos de igual costo (1.9308 M€/año); bienestar promedio entre -3771.27 y -2600.38 M€,,,4.0,276.45,275.6
+Garver,Costo-min E2,"2-3, 3-5, 4-6 (3)","2-3, 3-5, 4-6 (3)",True,25.1,25.1,292.71,292.71,0.001,gurobi,costo_min,optimal,0.0,0.06,2 planes óptimos de igual costo (2.5100 M€/año); bienestar promedio entre -556.54 y 292.71 M€,,,2.0,307.79,291.5
+Garver,Costo-min E3,"2-6, 3-5, 4-6 (2)","2-6, 3-5, 4-6 (2)",True,21.24,21.24,-423.57,-423.57,-0.001,gurobi,costo_min,optimal,0.0,0.03,,,,1.0,303.19,286.62
+Garver,Contingencia 1-2,"2-3, 3-5, 4-6 (3)","2-3, 3-5, 4-6 (3)",True,25.1,25.1,292.71,292.71,0.001,gurobi,kkt,optimal,0.0,0.6,,,,,,
+Garver,Contingencia 1-4,"2-3, 3-5, 4-6 (3)","2-3, 3-5, 4-6 (3)",True,25.1,25.1,292.71,292.71,0.001,gurobi,kkt,optimal,0.0,0.63,,,,,,
+Garver,Contingencia 1-5,"1-5, 2-3, 3-5, 4-6 (3)","1-5, 2-3, 3-5, 4-6 (3)",True,28.96,28.96,292.72,292.72,-0.002,gurobi,kkt,optimal,0.0,0.93,,,,,,
+Garver,Contingencia 2-3,"2-3, 3-5, 4-6 (3)","2-3, 3-5, 4-6 (3)",True,25.1,25.1,292.53,292.53,0.001,gurobi,kkt,optimal,0.0,0.64,,,,,,
+Garver,Contingencia 2-4,"2-3, 3-5, 4-6 (3)","2-3, 3-5, 4-6 (3)",True,25.1,25.1,292.71,292.71,0.001,gurobi,kkt,optimal,0.0,0.48,,,,,,
+Garver,Contingencia 3-5,"2-3, 3-5 (2), 4-6 (3)","2-3, 3-5 (2), 4-6 (3)",True,28.96,28.96,292.7,292.7,0.001,gurobi,kkt,optimal,0.0,0.82,,,,,,
+IEEE 24,Bilevel,"6-10, 10-11, 11-13, 14-23","6-10, 10-11, 11-13, 14-23",True,22.99,22.99,742.78,742.59,0.025,highs,kkt,optimal,0.0,20.53,,740.4785,740.4785,,,
+IEEE 24,Costo-min E1,"6-7, 7-8, 13-14","6-7, 7-8, 13-14",True,9.02,9.02,-2430.25,-2430.44,0.008,gurobi,costo_min,optimal,0.0,0.08,,,,1.0,669.69,587.83
+IEEE 24,Costo-min E2,"2-8, 6-7 (2), 7-8, 11-13","2-8, 6-7 (2), 7-8, 11-13",True,17.48,17.48,687.35,687.17,0.027,gurobi,costo_min,optimal,0.0,0.17,,,,1.0,677.98,606.54
+IEEE 24,Costo-min E3,"6-10, 7-8 (2), 13-14","6-10, 7-8 (2), 13-14",True,9.13,9.13,-1399.57,-1399.75,0.013,gurobi,costo_min,optimal,1.2165174536557843e-16,0.07,,,,1.0,701.3,621.62
+IEEE 24 multicont.,Bilevel,"3-9, 6-10, 7-8 (2), 10-11, 11-13, 13-14","3-9, 6-10, 7-8 (2), 10-11, 11-13, 13-14",True,28.64,28.64,718.16,717.97,0.027,highs,unico,optimal,0.0,479.39,"resuelto con el modelo de un nivel; certificado en el MILP KKT con x fijo (715.2960 = 715.2960 M€, 1.8 s)",715.296,715.296,,,

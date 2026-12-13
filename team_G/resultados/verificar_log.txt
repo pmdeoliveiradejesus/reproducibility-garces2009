@@ -1,0 +1,24 @@
+[OK] Garver binivel: plan 2-3, 3-5, 4-6 (3)
+[OK] Garver binivel: inversión y bienestar 25.10 / 292.71
+[OK] Garver: objetivo KKT = un nivel 290.2040 / 290.2040
+[OK] RTS multicontingencia: KKT con x fijo = un nivel 715.2960 / 715.2960
+[OK] RTS multicontingencia: pesos suman 1 
+[OK] Heydari caso 1: plan 2-6 (4), 3-5 (3) | — | 180.0 M$
+[OK] Heydari caso 2: plan 2-6 (4), 3-5 (2), 4-6 (2), 5-6 (2) | — | 342.0 M$
+[OK] Heydari caso 3: plan 2-6 (4), 3-5 (3), 3-6, 4-6 (2) | 2-6 | 342.6 M$
+[OK] Heydari caso 4: plan 2-6 (4), 3-5 (3), 4-6 (3) | 2-6 | 324.6 M$
+[OK] PEM 2m+1 bloque 1: pesos y momentos 
+[OK] PEM 2m bloque 1: pesos y momentos 
+[OK] PEM 2m+1 bloque 2: pesos y momentos 
+[OK] PEM 2m bloque 2: pesos y momentos 
+[OK] PEM 2m+1 bloque 3: pesos y momentos 
+[OK] PEM 2m bloque 3: pesos y momentos 
+[OK] PEM 2m+1 bloque 4: pesos y momentos 
+[OK] PEM 2m bloque 4: pesos y momentos 
+[OK] PEM 2m+1 bloque 5: pesos y momentos 
+[OK] PEM 2m bloque 5: pesos y momentos 
+[OK] Segmentación optimo: horas y energía 
+[OK] Segmentación igual: horas y energía 
+[OK] Segmentación pico: horas y energía 
+
+Todo bien

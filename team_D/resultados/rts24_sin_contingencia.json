@@ -1,0 +1,82 @@
+{
+  "bilevel": {
+    "plan": "6-10, 10-11, 11-13, 14-23",
+    "inv": 22.98772,
+    "swm": 742.5893749049523,
+    "obj": 740.2906029049535,
+    "t": 4.205434322357178,
+    "t_oraculo": 0.3251056671142578,
+    "max_phi": 242.04970315715724,
+    "impresos": {
+      "plan": "6-10, 10-11, 11-13, 14-23",
+      "swm": 742.77727690496,
+      "obj": 740.4785049049599,
+      "t": 4.409114122390747
+    }
+  },
+  "costmin": {
+    "Min-costos Esc. 1": {
+      "plan_solver": "6-7, 7-8, 13-14",
+      "inv": 9.02208,
+      "optimos_empatados": 1,
+      "plan_paper_en_pool": true,
+      "estado": "OPTIMO"
+    },
+    "Min-costos Esc. 2": {
+      "plan_solver": "2-8, 6-7 (2), 7-8, 11-13",
+      "inv": 17.48372,
+      "optimos_empatados": 1,
+      "plan_paper_en_pool": true,
+      "estado": "OPTIMO"
+    },
+    "Min-costos Esc. 3": {
+      "plan_solver": "6-10, 7-8 (2), 13-14",
+      "inv": 9.12624,
+      "optimos_empatados": 1,
+      "plan_paper_en_pool": true,
+      "estado": "OPTIMO"
+    }
+  },
+  "swm_planes": {
+    "Bilevel": {
+      "paper": 742.59,
+      "impresos": 742.7772769045943,
+      "exactos": 742.5893749045941,
+      "racion": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Min-costos Esc. 1": {
+      "paper": -2430.44,
+      "impresos": -2430.2531683792076,
+      "exactos": -2430.4395373792254,
+      "racion": [
+        0.0,
+        145.7228268087491,
+        4.980530297837419
+      ]
+    },
+    "Min-costos Esc. 2": {
+      "paper": 687.17,
+      "impresos": 687.3538346696257,
+      "exactos": 687.1665896696256,
+      "racion": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Min-costos Esc. 3": {
+      "paper": -1399.75,
+      "impresos": -1399.5661692601627,
+      "exactos": -1399.7525382601639,
+      "racion": [
+        0.0,
+        95.4699522037674,
+        0.0
+      ]
+    }
+  }
+}

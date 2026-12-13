@@ -1,0 +1,9 @@
+# versiones con las que se generaron los resultados entregados (Python 3.13)
+pyomo==6.10.1
+highspy==1.16.0
+pandas==3.0.5
+numpy==2.5.3
+openpyxl==3.1.5
+matplotlib==3.11.2
+# opcional: Gurobi (licencia académica completa; la de pip está limitada en tamaño)
+# gurobipy==14.0.0
